@@ -1,0 +1,83 @@
+.yellow {
+    background-color: rgba(230, 230, 17, 0.767);
+}
+
+.blueviolet {
+    background-color: blueviolet;
+}
+
+.yellowgreen {
+    background-color: yellowgreen;
+}
+
+.violet {
+    background-color: violet;
+}
+
+.bluegreen {
+    background-color: rgb(0, 225, 255);
+}
+
+.red {
+    background-color: rgb(255, 0, 0);
+}
+
+.blue {
+    background-color: blue;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.purple {
+    background-color: purple;
+}
+
+.green {
+    background-color: rgba(4, 214, 4, 0.774);
+}
+
+
+
+body {
+
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+    text-align: center;
+
+}
+
+#yellow {
+    margin-top: 4rem;
+}
+
+.btn {
+    width: 280px;
+    height: 60px;
+    border-radius: 50px;
+    border: none;
+    box-shadow: 0 2px 2px 4.5px rgba(0, 0, 0, 0.1);
+    font-size: 40px;
+    font-weight: bold;
+    background-color: #777;
+    color: #eee;
+    text-align: center;
+    align-items: center;
+
+}
+
+#text {
+    width: 560px;
+    height: 120px;
+    border-radius: 100px;
+    border: none;
+
+}
+
+.btn:hover {
+    box-shadow: 0 3px 3px 6.75px rgba(0, 0, 0, 0.2);
+    background-color: #666;
+}

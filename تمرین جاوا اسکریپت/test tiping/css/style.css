@@ -1,0 +1,31 @@
+/* فونت‌ها */
+@font-face{font-family:aviny;src:url("/defalt/aviny_ygxd.ttf");}
+@font-face{font-family:koodak;src:url("/defalt/B\ Koodak\ Bold_0.ttf");}
+@font-face{font-family:sans;src:url("/defalt/Iranian\ Sans.ttf");}
+@font-face{font-family:vijaya;src:url("/defalt/Vijaya\ Bold.ttf");}
+/* رنگ اصلی */
+:root{--body:#eee;}
+/* همه المنت‌ها */
+*{font-weight:bold;}
+/* هدر */
+body{background-color:var(--body);}
+#header{flex-direction:column;justify-content:center;text-align:center;align-items:center;margin-top:4%;margin-bottom:3%;font-family:aviny;font-size:30px;}
+/* منو */
+#navbar{flex-direction:column;justify-content:center;text-align:center;align-items:center;font-family:sans;font-size:25px;}
+/* بخش اصلی */
+#section{margin:0;display:flex;flex-direction:column;justify-content:center;text-align:center;align-items:center;}
+/* متن اصلی */
+#labletext{font-family:koodak;font-size:45px;}
+#origintext,#textp{width:900px;height:60px;background-color:#e3e3e3;font-family:vijaya;font-size:50px;margin:15px;padding:5px;border-radius:2rem;border:7px solid transparent;outline:none;box-shadow:rgba(95,95,95,.2) 5px 5px 4px 0;}
+#textp{margin-bottom:30px;text-align:center;}
+#textp:hover{cursor:pointer;}
+#textp:focus{border-color:#1f7d53a1;box-shadow:0 0 5px rgba(31,125,83,.5);}
+/* دکمه ریست */
+#reset,#reset:focus{margin:15px;font-family:sans;font-size:30px;padding:15px;width:900px;height:60px;border-radius:2rem;background-color:#e2e2e2;border:2px solid transparent;box-shadow:rgba(95,95,95,.2) 5px 5px 4px 0;transition:all ease .35s;}
+#reset:hover{cursor:pointer;background-color:#dadada;box-shadow:rgb(31,125,83) 0 0 5px;font-size:27px;}
+#resset:focus{font-size:0;}
+/* رنگ‌ها */
+span{color:var(--body);}
+.red{border-color:rgba(255,60,60,.767)!important;}
+.yellow{border-color:rgb(167,167,0)!important;}
+.green{border-color:#1f7d53a1!important;}
